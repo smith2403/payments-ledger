@@ -1,3 +1,18 @@
+# Python
 .venv/
-node_modules/
 __pycache__/
+*.pyc
+.pytest_cache/
+
+# Node / frontend
+node_modules/
+dist/
+
+# Secrets and local settings (never commit these)
+.env
+.env.*
+
+# Editor and system files
+.vscode/
+.DS_Store
+Thumbs.db
